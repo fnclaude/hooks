@@ -19,13 +19,13 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/fnrhombus/claude-code-hooks.git",
+    "url": "git+https://github.com/fnclaude/hooks.git",
     "directory": "packages/core"
   },
   "bugs": {
-    "url": "https://github.com/fnrhombus/claude-code-hooks/issues"
+    "url": "https://github.com/fnclaude/hooks/issues"
   },
-  "homepage": "https://github.com/fnrhombus/claude-code-hooks#readme",
+  "homepage": "https://github.com/fnclaude/hooks#readme",
   "type": "module",
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",

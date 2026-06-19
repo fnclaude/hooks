@@ -29,7 +29,7 @@ All PRs require CI green + at least one maintainer review before merge.
 Requires Node 20+ and pnpm 10+. The project uses [mise](https://mise.jdx.dev/) for tool version management; `mise install` will fetch the right versions.
 
 ```bash
-git clone https://github.com/fnrhombus/claude-code-hooks
+git clone https://github.com/fnclaude/hooks
 cd claude-code-hooks
 mise install        # or: corepack enable && nvm use 20
 pnpm install

@@ -461,7 +461,7 @@ async function main(): Promise<void> {
     const entry =
       `\n## ${new Date().toISOString().slice(0, 10)} — sha256 ${newHash} (issue #${issueNumber})\n\n` +
       `Auto-sync for upstream hash \`${newHash}\` failed after ${totalAttempts} attempts.\n` +
-      `See [#${issueNumber}](https://github.com/fnrhombus/claude-code-hooks/issues/${issueNumber}).\n`;
+      `See [#${issueNumber}](https://github.com/fnclaude/hooks/issues/${issueNumber}).\n`;
 
     const existing = existsSync(BLOCKERS_FILE) ? readFileSync(BLOCKERS_FILE, "utf8") : "# Blockers\n\nLong-standing issues the auto-sync pipeline couldn't handle.\n";
     writeFileSync(BLOCKERS_FILE, existing + entry);

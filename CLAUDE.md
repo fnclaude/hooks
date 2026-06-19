@@ -26,7 +26,7 @@ When cutting a **major version** (breaking change), the `^0.x.y` / `^1.x.y` care
 
 1. Merge the breaking change on main here. Bump to the new major version (e.g. `0.1.x` → `0.2.0` is NOT considered breaking under npm's `^0.x.y` rules — `^0.1.1` does NOT include `0.2.0`. Even minor bumps in the `0.x` range break the caret.).
 2. Wait for the CI publish workflow to push the new version to npm.
-3. Go to `c:\dev\fnrhombus.claude-code-pathfix`, bump the `@fnrhombus/claude-code-hooks` dep range in `package.json` by hand (e.g. `^0.1.1` → `^0.2.0`), run `npm install`, run `npm run build` + smoke test, commit, push.
+3. Go to `fnclaude/pathfix`, bump the `@fnrhombus/claude-code-hooks` dep range in `package.json` by hand (e.g. `^0.1.1` → `^0.2.0`), run `npm install`, run `npm run build` + smoke test, commit, push.
 4. pathfix's auto-publish workflow will pick up the new pathfix version and ship it.
 
 You'll know you're in this situation because the dependabot PR in pathfix will either (a) fail CI or (b) propose a range change that npm won't semver-match automatically.
